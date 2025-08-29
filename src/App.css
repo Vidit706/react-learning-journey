@@ -1,0 +1,15 @@
+.app {
+  /* border: 1px solid black; */
+  justify-content: center;
+  margin-left: 650px;
+}
+
+.app h1{
+  color: red;
+  text-decoration: dotted;
+}
+
+.app p{
+  /* justify-content: center; */
+  text-align: center;
+}
